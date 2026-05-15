@@ -5,8 +5,12 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "2-step discrete quantum walk on a 4-node cycle using Hadamard coin.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "education"
+    "foundational"
   ],
   "techniques": [
     "gate"
@@ -20,9 +24,10 @@
     "graph",
     "coin-operator"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1993
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
